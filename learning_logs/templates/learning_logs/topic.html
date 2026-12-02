@@ -1,0 +1,14 @@
+{% extends "learning_logs/base.html" %}
+
+{% block content %}
+    <h1>{{ topic }}</h1>
+    <h2>Entries</h2>
+    {% for entry in entries %}
+        <article>
+            <p><time datetime="{{ entry.date_added|date:'c' }}">{{ entry.date_added|date:"M j, Y H:i" }}</time></p>
+            {{ entry.text|linebreaks }}
+        </article>
+    {% empty %}
+        <p>No entries have been added for this topic yet.</p>
+    {% endfor %}
+{% endblock content %}

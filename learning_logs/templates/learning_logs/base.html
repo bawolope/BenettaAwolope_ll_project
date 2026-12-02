@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Benetta Awolope’s Learning Log</title>
+</head>
+<body>
+    <nav aria-label="Main navigation">
+        <a href="{% url 'learning_logs:index' %}">Benetta Awolope’s Learning Log</a>
+        <a href="{% url 'learning_logs:topics' %}">Topics</a>
+    </nav>
+    <main>
+        {# Each page supplies its own content inside this shared layout. #}
+        {% block content %}{% endblock content %}
+    </main>
+</body>
+</html>
